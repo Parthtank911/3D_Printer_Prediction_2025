@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>3D Print Fault Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <h1>3D Printer Material Prediction</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/predict">Predict</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Welcome to Smart 3D Printing!</h2>
+    <p>
+        This web application helps you avoid failed 3D prints by predicting faults before they happen.
+        Using machine learning and analysis of movement data (X, Y, Z), we help you reduce material waste,
+        minimize downtime, and achieve better quality prints.
+    </p>
+
+    <h2>Why Use This App?</h2>
+    <ul>
+        <li> Real-time analysis of 3D printer movement</li>
+        <li> Intelligent machine learning prediction engine</li>
+        <li> Reduce failed prints and wasted filament</li>
+        <li>Increase print efficiency and success rate</li>
+        <li>Easy-to-use interface for both hobbyists and professionals</li>
+    </ul>
+
+    <h2>How It Works</h2>
+    <ol>
+        <li>You enter movement data (X, Y, Z) from your printer.</li>
+        <li>The system uses a trained ML model to predict if it's safe to continue.</li>
+        <li>You get instant feedback: <strong>"Continue Printing"</strong> or <strong>"Do Not Continue"</strong>.</li>
+    </ol>
+
+    <p style="margin-top: 20px;">
+        Ready to try it? Head over to the <a href="/predict">Predict</a> page and enter your movement data!
+    </p>
+</div>
+
+<footer>
+    &copy; 2025 3D Print Predict — Built with Machine Learning
+</footer>
+</body>
+</html>

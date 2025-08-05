@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predict - 3D Print Fault Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header>
+    <h1>Predict Fault</h1>
+    <nav>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/services">Services</a>
+        <a href="/predict">Predict</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Enter Movement Data</h2>
+    <form action="/predict" method="post">
+        <label for="x_value">X Value:</label>
+        <input type="text" name="x_value" required>
+
+        <label for="y_value">Y Value:</label>
+        <input type="text" name="y_value" required>
+
+        <label for="z_value">Z Value:</label>
+        <input type="text" name="z_value" required>
+
+        <button type="submit">Predict Fault</button>
+    </form>
+
+   {% if prediction %}
+    <h3>Prediction: <strong>{{ prediction }}</strong></h3>
+    {% if 'Continue' in message %}
+        <div class="alert success">{{ message }}</div>
+    {% else %}
+        <div class="alert error">{{ message }}</div>
+    {% endif %}
+{% endif %}
+
+</div>
+
+<footer>
+    &copy; 2025 3D Print Predict
+</footer>
+</body>
+</html>
